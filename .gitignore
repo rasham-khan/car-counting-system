@@ -1,0 +1,34 @@
+# First-run runtime and downloaded dependencies
+.runtime/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+pip-wheel-metadata/
+
+# Downloaded neural-network weights (the setup script fetches YOLO11m)
+Yolo-Weights/*.pt
+*.onnx
+*.engine
+*.safetensors
+
+# Private inputs, outputs, and saved project data
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.m4v
+*.csv
+*.json
+SETUP-LOG.txt
+.first_setup_complete
+python-*-amd64.exe
+
+# Build output and local editor/OS state
+build/
+dist/
+.pytest_cache/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini

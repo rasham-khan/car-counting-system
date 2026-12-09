@@ -1,0 +1,2 @@
+YOLO11m model is downloaded here automatically by Setup-For-New-PC.bat.
+Do not download a model manually for the first setup.

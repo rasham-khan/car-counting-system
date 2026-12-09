@@ -1,0 +1,17 @@
+CHAPTER 11 - CAR COUNTING SYSTEM
+FIRST TIME ON A NEW WINDOWS COMPUTER
+
+1. Copy this complete folder to the new computer (USB or ZIP transfer).
+2. If it is a ZIP file, right-click it and choose Extract All.
+3. Open the extracted folder. Do not move or separate its files.
+4. Double-click Setup-For-New-PC.bat and keep the computer connected to the internet.
+5. Wait until the screen says SETUP COMPLETE. Setup downloads Python, app libraries, and the YOLO11m model into this folder.
+6. Double-click the Car Counting System desktop shortcut.
+7. In the app, open your traffic video, draw roads/lines, then click Start.
+
+You do not need to install Python or download a model yourself.
+Setup needs internet the first time and several GB of free space.
+The app runs in CPU mode by default. NVIDIA GPU setup is optional.
+
+If setup fails, reconnect to the internet, run Setup-For-New-PC.bat again,
+and read SETUP-LOG.txt. Read README-NEW-PC.md for the full guide.
